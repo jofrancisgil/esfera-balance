@@ -1,0 +1,71 @@
+{
+  "configVersion": "v3",
+  "app": {
+    "appId": 1058240,
+    "appName": "Esfera Balance Gold",
+    "appType": "watchface",
+    "version": {
+      "code": 1,
+      "name": "1.0.0"
+    },
+    "icon": "icon.png",
+    "vender": "jofrancisgil",
+    "description": "Esfera analógica AMOLED negra y dorada para Amazfit Balance (480x480)"
+  },
+  "permissions": [
+    "data:user.hd.heart_rate",
+    "data:user.hd.step",
+    "data:user.hd.calorie",
+    "data:user.hd.pai",
+    "data:user.hd.sleep",
+    "data:user.hd.stress",
+    "data:user.hd.spo2",
+    "data:user.hd.workout",
+    "data:user.hd.fat_burning",
+    "device:os.local_storage"
+  ],
+  "runtime": {
+    "apiVersion": {
+      "compatible": "3.0.0",
+      "target": "3.6.0",
+      "minVersion": "3.0.0"
+    },
+    "type": 2
+  },
+  "targets": {
+    "amazfit-balance": {
+      "module": {
+        "watchface": {
+          "path": "watchface/index",
+          "main": 1,
+          "editable": 0,
+          "lockscreen": 1
+        }
+      },
+      "platforms": [
+        {
+          "name": "Amazfit Balance",
+          "deviceSource": 8519936
+        },
+        {
+          "name": "Amazfit BalanceW",
+          "deviceSource": 8519937
+        },
+        {
+          "name": "Amazfit BalanceWN",
+          "deviceSource": 8519939
+        }
+      ],
+      "designWidth": 480
+    }
+  },
+  "i18n": {
+    "es-ES": {
+      "appName": "Esfera Balance Gold"
+    },
+    "en-US": {
+      "appName": "Balance Gold Watchface"
+    }
+  },
+  "defaultLanguage": "es-ES"
+}

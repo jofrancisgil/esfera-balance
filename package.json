@@ -1,0 +1,14 @@
+{
+  "name": "esfera-balance",
+  "version": "1.0.0",
+  "description": "Esfera analógica AMOLED negra y dorada para Amazfit Balance (Zepp OS 3/4, 480x480)",
+  "private": true,
+  "scripts": {
+    "build": "zeus build",
+    "dev": "zeus dev",
+    "preview": "zeus preview"
+  },
+  "devDependencies": {
+    "@zeppos/zeus-cli": "latest"
+  }
+}

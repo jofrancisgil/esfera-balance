@@ -1,4 +1,5 @@
 App({
+  globalData: {},
   onCreate() {},
-  onDestroy() {}
+  onDestroy() {},
 })

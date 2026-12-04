@@ -5,8 +5,8 @@
     "appName": "Esfera Balance Gold",
     "appType": "watchface",
     "version": {
-      "code": 1,
-      "name": "1.0.0"
+      "code": 2,
+      "name": "1.0.1"
     },
     "icon": "icon.png",
     "vender": "jofrancisgil",
@@ -16,21 +16,17 @@
     "data:user.hd.heart_rate",
     "data:user.hd.step",
     "data:user.hd.calorie",
-    "data:user.hd.pai",
     "data:user.hd.sleep",
     "data:user.hd.stress",
     "data:user.hd.spo2",
-    "data:user.hd.workout",
-    "data:user.hd.fat_burning",
-    "device:os.local_storage"
+    "data:user.hd.workout"
   ],
   "runtime": {
     "apiVersion": {
       "compatible": "3.0.0",
-      "target": "3.6.0",
+      "target": "3.0.0",
       "minVersion": "3.0.0"
-    },
-    "type": 2
+    }
   },
   "targets": {
     "amazfit-balance": {
@@ -39,7 +35,8 @@
           "path": "watchface/index",
           "main": 1,
           "editable": 0,
-          "lockscreen": 1
+          "lockscreen": 1,
+          "hightCost": 0
         }
       },
       "platforms": [
